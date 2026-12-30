@@ -1,0 +1,26 @@
+[package]
+name = "archui-app"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+# The binary name is what macOS shows in the Dock and menu bar.
+[[bin]]
+name = "archui"
+path = "src/main.rs"
+
+[dependencies]
+archui-model = { version = "0.1.0", path = "../archui-model" }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+# runtime_shaders: no need for the separate Xcode Metal Toolchain download at build time.
+gpui = { version = "0.2.2", features = ["runtime_shaders"] }
+url = "2" # already used by GPUI; decodes the file URLs Finder sends
+
+[dev-dependencies]
+gpui = { version = "0.2.2", features = ["test-support"] }
+
+# Same versions GPUI already uses, for trackpad pinches and the Dock icon.
+[target.'cfg(target_os = "macos")'.dependencies]
+block = "0.1"
+objc = "0.2"

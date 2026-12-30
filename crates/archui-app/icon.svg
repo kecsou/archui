@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 1024 1024">
+  <!-- An "A" drawn as a diagram: three connected components, the top one with something inside. -->
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="#2563eb"/>
+  <g stroke="#ffffff" stroke-width="48" fill="none">
+    <path d="M512 320 L322 710"/>
+    <path d="M512 320 L702 710"/>
+    <path d="M400 550 H624"/>
+  </g>
+  <g fill="#ffffff">
+    <rect x="397" y="215" width="230" height="185" rx="46"/>
+    <rect x="222" y="630" width="200" height="160" rx="40"/>
+    <rect x="602" y="630" width="200" height="160" rx="40"/>
+  </g>
+  <rect x="457" y="268" width="110" height="79" rx="20" fill="#2563eb"/>
+</svg>
