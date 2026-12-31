@@ -83,3 +83,7 @@ paths, which you can share or put in git. It never holds diagram content.
 ## Not in this prototype yet
 
 Text editing (renaming in place), undo/redo, draw.io import, styling, multi-selection, snapping, links between projects.
+
+## Licence
+
+[Apache 2.0](LICENSE)
